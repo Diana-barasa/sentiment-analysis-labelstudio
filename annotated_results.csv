@@ -1,0 +1,49 @@
+annotation_id,annotator,created_at,id,intent,lead_time,text,updated_at
+,,,,,,,
+22,1,2026-12-04T03:30:13.577949Z,1,Billing & Payments,411.773,"Hi, I was charged twice on my credit card for my monthly subscription this morning. Can you refund the duplicate charge?",2026-12-04T03:30:13.577973Z
+,,,,,,,
+21,1,2026-12-04T03:22:51.797993Z,2,Technical Support / Bug,146.178,The mobile app keeps crashing every time I try to upload a PDF invoice on iOS 18.,2026-12-04T03:22:51.798017Z
+,,,,,,,
+23,1,2026-12-04T03:31:22.984601Z,3,Account & Login Issues,52.533,I forgot my password and the reset link isn't arriving in my inbox. Please help me get back into my account.,2026-12-04T03:31:22.984624Z
+,,,,,,,
+24,1,2026-12-04T03:31:44.580608Z,4,Order Status & Shipping,13.862,Where is my order #48291? The tracking link hasn't updated in four days.,2026-12-04T03:31:44.580631Z
+,,,,,,,
+25,1,2026-12-04T03:32:17.955892Z,5,Returns & Refunds,29.736,"The jacket I ordered arrived today, but it's too small. How do I start a return and get a refund?",2026-12-04T03:32:17.955941Z
+,,,,,,,
+26,1,2026-12-04T03:33:36.294036Z,6,Product Inquiry,71.399,Does your Pro plan support single sign-on (SSO) and custom user roles for a team of 25?,2026-12-04T03:33:36.294080Z
+,,,,,,,
+27,1,2026-12-04T03:33:59.510287Z,7,Cancel Subscription,19.892,I'd like to cancel my subscription before the next billing cycle starts on the 15th.,2026-12-04T03:33:59.510328Z
+,,,,,,,
+28,1,2026-12-04T03:34:24.763808Z,8,General Feedback / Other,22.215,Just wanted to say your new dashboard layout is super clean and much faster than before!,2026-12-04T03:34:24.763833Z
+,,,,,,,
+29,1,2026-12-04T03:35:33.671518Z,9,Billing & Payments,65.393,Can I switch my billing cycle from monthly to annual and apply the 20% promo code?,2026-12-04T03:35:33.671579Z
+,,,,,,,
+30,1,2026-12-04T03:36:15.424589Z,10,Technical Support / Bug,35.865,I'm getting a 502 Bad Gateway error whenever I export my analytics report to CSV.,2026-12-04T03:36:15.424650Z
+,,,,,,,
+31,1,2026-12-04T03:36:44.023454Z,11,Account & Login Issues,23.887,"My account got locked after too many login attempts, and I also changed my phone number so 2FA isn't working.",2026-12-04T03:36:44.023530Z
+,,,,,,,
+32,1,2026-12-04T03:38:09.529687Z,12,Order Status & Shipping,81.022,"Do you offer expedited overnight shipping to Nairobi, and how much does it cost?",2026-12-04T03:38:09.530239Z
+,,,,,,,
+33,1,2026-12-04T03:38:57.306982Z,13,Returns & Refunds,42.691,My package arrived damaged—the screen has a crack in the corner. I need a replacement or a full refund.,2026-12-04T03:38:57.307025Z
+,,,,,,,
+34,1,2026-12-04T03:39:17.410227Z,14,Product Inquiry,12.027,Are the wireless headphones compatible with both Windows laptops and PlayStation 5?,2026-12-04T03:39:17.410287Z
+,,,,,,,
+35,1,2026-12-04T03:40:01.788440Z,15,Cancel Subscription,39.833,Please close my account permanently and delete all my saved payment details.,2026-12-04T03:40:01.788495Z
+,,,,,,,
+36,1,2026-12-04T03:40:27.352325Z,16,General Feedback / Other,21.88,It would be great if you could add dark mode and keyboard shortcuts to the web editor.,2026-12-04T03:40:27.352394Z
+,,,,,,,
+37,1,2026-12-04T03:41:10.006723Z,17,Billing & Payments,37.969,Why did my invoice jump from $29 to $49 this month without any prior notice?,2026-12-04T03:41:10.006761Z
+,,,,,,,
+38,1,2026-12-04T03:42:08.128616Z,18,Technical Support / Bug,39.61,Webhook notifications stopped firing around 2 PM UTC today. Is there an ongoing outage?,2026-12-04T03:42:08.128679Z
+,,,,,,,
+39,1,2026-12-04T03:42:30.071843Z,19,Account & Login Issues,16.313,How do I update the primary email address associated with my profile?,2026-12-04T03:42:30.071895Z
+,,,,,,,
+40,1,2026-12-04T03:42:45.420166Z,20,Order Status & Shipping,11.227,"My delivery says 'Delivered' on the courier page, but nothing was left at my front door.",2026-12-04T03:42:45.420210Z
+,,,,,,,
+41,1,2026-12-04T03:43:23.056597Z,21,Returns & Refunds,34.091,I sent my return package back a week ago—when will the funds appear back in my bank account?,2026-12-04T03:43:23.056660Z
+,,,,,,,
+42,1,2026-12-04T03:43:32.511134Z,22,Product Inquiry,5.933,When will the navy blue medium size be back in stock?,2026-12-04T03:43:32.511191Z
+,,,,,,,
+43,1,2026-12-04T03:43:51.723491Z,23,Cancel Subscription,14.876,I'm no longer using the service and want to stop recurring payments immediately.,2026-12-04T03:43:51.723517Z
+,,,,,,,
+44,1,2026-12-04T03:44:03.058241Z,24,,7.193,Shoutout to Sarah on your support team—she resolved my issue in under five minutes!,2026-12-04T03:44:03.058373Z

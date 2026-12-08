@@ -1,0 +1,12 @@
+# python virtual enviroment
+labelstudio-313/
+
+# python cache files
+_pycache_/
+*.pyc
+
+# Local databases
+*.db
+
+# Environment variables
+.env
