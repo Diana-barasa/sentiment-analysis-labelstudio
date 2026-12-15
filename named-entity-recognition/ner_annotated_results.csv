@@ -1,0 +1,21 @@
+annotation_id	annotator	created_at	id	label	lead_time	text	updated_at
+							
+45	1	2026-12-14T14:43:29.861101Z	1	[{"start":0,"end":5,"text":"John ","labels":["PERSON"]},{"start":14,"end":23,"text":"Microsoft","labels":["PERSON"]},{"start":27,"end":35,"text":"Nairobi.","labels":["LOCATION"]}]	223.49	John works at Microsoft in Nairobi.	2026-12-14T14:43:29.861131Z
+							
+46	1	2026-12-14T14:45:50.970285Z	2	[{"start":0,"end":4,"text":"Mary","labels":["PERSON"]},{"start":17,"end":25,"text":" Mombasa","labels":["LOCATION"]},{"start":29,"end":35,"text":"Monday","labels":["DATE"]}]	141.086	Mary travelled to Mombasa on Monday.	2026-12-14T14:51:06.795200Z
+							
+47	1	2026-12-14T14:46:44.388316Z	3	[{"start":0,"end":6,"text":"Google","labels":["ORGANIZATION"]},{"start":29,"end":35,"text":" Kenya","labels":["LOCATION"]}]	95.898	Google opened a new office in Kenya.	2026-12-14T14:52:27.706122Z
+							
+48	1	2026-12-14T14:49:22.834421Z	4	[{"start":0,"end":5,"text":"Peter","labels":["PERSON"]},{"start":17,"end":34,"text":"Maseno University","labels":["ORGANIZATION"]}]	139.93	Peter studied at Maseno University.	2026-12-14T14:49:22.834445Z
+							
+49	1	2026-12-15T02:27:21.690318Z	5	[{"start":0,"end":4,"text":"Jane","labels":["PERSON"]},{"start":12,"end":20,"text":" London ","labels":["LOCATION"]},{"start":23,"end":32,"text":"December.","labels":["DATE"]}]	63.115	Jane visited London in December.	2026-12-15T02:27:21.690392Z
+							
+50	1	2026-12-15T02:28:09.041547Z	6	[{"start":0,"end":5,"text":"David","labels":["PERSON"]},{"start":16,"end":33,"text":"Safaricom Limited","labels":["ORGANIZATION"]}]	23.917	David works for Safaricom Limited.	2026-12-15T02:28:09.041571Z
+							
+51	1	2026-12-15T02:28:49.577797Z	7	[{"start":31,"end":46,"text":"15 January 2027","labels":["DATE"]}]	36.202	The meeting will take place on 15 January 2027.	2026-12-15T02:28:49.577846Z
+							
+52	1	2026-12-15T02:29:36.401553Z	8	[{"start":0,"end":5,"text":"Grace","labels":["PERSON"]},{"start":14,"end":21,"text":" Kisumu","labels":["LOCATION"]}]	40.782	Grace lives in Kisumu.	2026-12-15T02:29:36.401599Z
+							
+53	1	2026-12-15T02:33:35.556163Z	9	[{"start":0,"end":10,"text":"Microsoft ","labels":["ORGANIZATION"]},{"start":16,"end":21,"text":"James","labels":["PERSON"]},{"start":25,"end":34,"text":"September","labels":["DATE"]}]	311.872	Microsoft hired James in September.	2026-12-15T02:34:56.256625Z
+							
+54	1	2026-12-15T02:35:39.057648Z	10	[{"start":4,"end":19,"text":"United Nations ","labels":["ORGANIZATION"]},{"start":35,"end":43,"text":" Nairobi","labels":["LOCATION"]}]	29.146	The United Nations has an office in Nairobi	2026-12-15T02:35:39.057689Z
